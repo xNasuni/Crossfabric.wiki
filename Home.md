@@ -8,6 +8,6 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 > Server-side support is planned for a future update.
 
 ### Pages
-[Command Registration](pages)<br>
-[Text Objects]()<br>
-[JRE Compatability]()
+[Command Registration](Commands)<br>
+[Text Objects](Text)<br>
+[JRE Compatability](Compatability)
