@@ -11,3 +11,14 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 [Command Registration](Commands)<br>
 [Text Objects](Text)<br>
 [JRE Compatability](Compatability)
+
+### Maven implementation
+```gradle
+repositories {
+    maven { url = "https://api.modrinth.com/maven" }
+}
+
+dependencies {
+    modImplementation "maven.modrinth:crossfabric:1.0.0"
+}
+```
