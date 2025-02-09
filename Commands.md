@@ -13,18 +13,19 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 Crossfabric provides a `ClientCommandManager` object that lets you register an event for registering commands regardless of the Minecraft version the user is on, as well as accounting for breaking changes.
 
 ```kotlin
-ClientCommandManager.register(Consumer<CommandDispatcher<FabricClientCommandSource>>);
+ClientCommandManager.register(Consumer<CommandDispatcher<Object>>);
 ```
 
 This example registers a command called `example` with a example suggestion provider.
 ```java
 import ...
+import dev.xnasuni.crossfabric.multiversion.Text
 import dev.xnasuni.crossfabric.multiversion.ClientCommandManager
 
 public class ExampleMod implements ClientModInitializer {
     @Override public void onInitializeClient() {
         ClientCommandManager.register((dispatcher) -> {
-            SuggestionProvider<FabricClientCommandSource> exampleSuggestionProvider = (context, builder) - > {
+            SuggestionProvider<Object> exampleSuggestionProvider = (context, builder) -> {
                 String input = builder.getRemaining().toLowerCase();
 
                 for (String element: List.of("hELLO", "Uwu", "cute")) {
@@ -41,7 +42,7 @@ public class ExampleMod implements ClientModInitializer {
                     .suggests(exampleSuggestionProvider)
                     .executes(ctx -> {
                         String argument = getString(ctx, "argument")
-                        MinecraftClient.getInstance().player.sendMessage("You said: " + argument);
+                        MinecraftClient.getInstance().player.sendMessage(Text.of("You said: %s", argument));
                         return Command.SINGLE_SUCCESS;
                     })
                 )
