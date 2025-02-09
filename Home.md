@@ -31,5 +31,6 @@ repositories {
 
 dependencies {
     modImplementation "maven.modrinth:crossfabric:1.0.0"
+    modCompileOnly "maven.modrinth:crossfabric:1.0.0:sources"
 }
 ```
