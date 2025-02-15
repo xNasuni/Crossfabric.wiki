@@ -35,5 +35,5 @@ dependencies {
 >
 > You can see Crossfabric being used in [Player Visibility](https://github.com/xNasuni/PlayerVisibility)'s source code as an example.
 
-If you need help, please feel free to open a discussion in the [Discussions](https://github.com/xNasuni/Crossfabric/discussions) and ask for help.
+If you need help, please feel free to open a discussion in the [Discussions](https://github.com/xNasuni/Crossfabric/discussions) and ask for help.<br>
 If you have issues with Crossfabric, please open an issue in [Issues](https://github.com/xNasuni/Crossfabric/issues) and explain what's wrong.
