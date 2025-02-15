@@ -12,7 +12,7 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 ### Registering commands with Crossfabric
 Crossfabric provides a `ClientCommandManager` object that lets you register an event for registering commands regardless of the Minecraft version the user is on, as well as accounting for breaking changes.
 
-```kotlin
+```javascript
 ClientCommandManager.register(Consumer<CommandDispatcher<Object>>);
 ```
 
