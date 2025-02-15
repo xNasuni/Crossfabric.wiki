@@ -16,7 +16,22 @@ Crossfabric provides a `VersionedMixin` annotation that lets you control which M
 @VersionedMixin({ "list", "of", "conditions" })
 ```
 
-All conditions inside the `VersionedMixin` annotation get calculated whether or not it should run. You can use this as an example:
+>[!WARNING]
+>When using versioned mixins, you **must** convert all refmap entries to their obfuscated mappings. For example:
+
+```java
+// Original code
+@Inject(method = "close")
+
+// Required change
+@Inject(method = "method_1523(Z)V")
+```
+
+This will cause incompatibility when running it in your IDE. This currently can not be fixed, unless you want to use yarn mappings during development then convert them to obfuscated mappings on release.
+
+<br>
+
+Here's a simple example that limits a mixin to specific Minecraft versions:
 ```java
 @Mixin(MinecraftClient.class)
 @VersionedMixin({">=1.16.5", "<=1.18.2"})
@@ -27,6 +42,8 @@ public class ClientMixin {
     }
 }
 ```
+
+<br>
 
 In order for the `VersionedMixin` annotation to work, you must set the `"plugin"` attribute in your `modid.mixins.json` file to the `VersionedMixinPluginImpl` for it to work.
 ```json
@@ -45,6 +62,8 @@ In order for the `VersionedMixin` annotation to work, you must set the `"plugin"
   }
 }
 ```
+
+<br>
 
 If you need additional functionality, you can extend the base plugin:
 ```java
