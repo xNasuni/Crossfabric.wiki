@@ -46,7 +46,7 @@ In order for the `VersionedMixin` annotation to work, you must set the `"plugin"
 }
 ```
 
-If you need to use your own mixin plugin you can extend the `VersionedMixinPluginImpl` class and use the superclass to extend it's functionality
+If you need additional functionality, you can extend the base plugin:
 ```java
 package com.example.examplemod;
 
