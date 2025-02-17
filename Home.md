@@ -13,7 +13,7 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 [Command Registration](Commands)<br>
 [Versioned Mixins](Mixins)<br>
 [Text Objects](Text)<br>
-[JRE Compatability](Compatability)
+[JRE Compatability](Compatibility)
 
 ### Maven implementation
 ```gradle
