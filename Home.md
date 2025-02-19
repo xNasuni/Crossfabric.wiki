@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    modImplementation "maven.modrinth:crossfabric:1.0.0"
+    modImplementation "maven.modrinth:crossfabric:0.1.0"
 }
 ```
 
