@@ -33,5 +33,5 @@ dependencies {
 > 
 > Crossfabric is different—it's goal is to keep everything in **one jar** with minimal extra space. The user downloads a single file that works across all versions since 1.16.5.
 
-If you need help, please feel free to open a discussion in the [Discussions](https://github.com/xNasuni/Crossfabric/discussions) and ask for help.<br>
+If you need help, please feel free to open a discussion in the [Discussions](https://github.com/xNasuni/Crossfabric/discussions) and ask for help or DM me on Discord or join my Discord server to make a ticket.<br>
 If you have issues with Crossfabric, please open an issue in [Issues](https://github.com/xNasuni/Crossfabric/issues) and explain what's wrong.
