@@ -19,8 +19,8 @@ ClientCommandManager.register(Consumer<CommandDispatcher<Object>>);
 This example registers a command called `example` with a example suggestion provider.
 ```java
 import ...
-import dev.xnasuni.crossfabric.multiversion.VersionedText
-import dev.xnasuni.crossfabric.multiversion.ClientCommandManager
+import win.transgirls.crossfabric.multiversion.VersionedText
+import win.transgirls.crossfabric.multiversion.ClientCommandManager
 
 public class ExampleMod implements ClientModInitializer {
     @Override public void onInitializeClient() {
