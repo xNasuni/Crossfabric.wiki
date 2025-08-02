@@ -52,7 +52,7 @@ In order for the `VersionedMixin` annotation to work, you must set the `"plugin"
   "minVersion": "0.8",
   "package": "com.example.examplemod.mixin",
   "compatibilityLevel": "JAVA_8",
-  "plugin": "dev.xnasuni.crossfabric.multiversion.VersionedMixinPluginImpl",
+  "plugin": "win.transgirls.crossfabric.multiversion.VersionedMixinPluginImpl",
   "mixins": [
   ],
   "client": [
@@ -69,7 +69,7 @@ If you need additional functionality, you can extend the base plugin:
 ```java
 package com.example.examplemod;
 
-import dev.xnasuni.crossfabric.multiversion.VersionedMixinPluginImpl;
+import win.transgirls.crossfabric.multiversion.VersionedMixinPluginImpl;
 
 public class TestMixinPlugin extends VersionedMixinPluginImpl {
     @Override public boolean shouldApplyMixin(String className, String mixinClass) {
