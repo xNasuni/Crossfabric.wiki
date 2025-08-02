@@ -17,7 +17,7 @@ This might be tedious but I think it's worth it in the end, for the people using
 
 You might need to access a lot of things via reflection if they don't exist in the base version your mod is coded in. You can use Crossfabric's `ClassUtils` for getting things via reflection while supporting yarn and obfuscated names. See a small snippet of how it's used here:
 ```java
-package dev.xnasuni.crossfabric.tools;
+package win.transgirls.crossfabric.tools;
 
 public class TextImpl {
     public static Text translatable(String key, Object... args) {
