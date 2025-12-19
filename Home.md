@@ -33,5 +33,9 @@ dependencies {
 > 
 > Crossfabric is different—it's goal is to keep everything in **one jar** with minimal extra space. The user downloads a single file that works across all versions since 1.16.5.
 
+# Don't feel scared
+Remember, you don't have to support every version back to 1.16.5! You can use Crossfabric for a smaller range of modern versions like 1.20→1.21.8. This still gives your users the convenience of a single-file installation without adding to the complexity of maintaining legacy compatibility.
+
+# For issues
 If you need help, please feel free to open a discussion in the [Discussions](https://github.com/xNasuni/Crossfabric/discussions) and ask for help or DM me on Discord or join my Discord server to make a ticket.<br>
 If you have issues with Crossfabric, please open an issue in [Issues](https://github.com/xNasuni/Crossfabric/issues) and explain what's wrong.
