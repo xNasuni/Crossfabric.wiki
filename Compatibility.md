@@ -12,7 +12,7 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 ### Maintaining Compatibility
 Since the JRE can run code from previous versions, your mod should target `Java 8`, and you shouldn't use any features from any version above that.
 
-You should test across all versions from 1.16.5 to 1.21.4+ and make sure all your mods features work on all versions.
+You should test across all versions **of the range you want to support** (for example, 1.20→1.21.8) and make sure all your mods features work on these versions.
 This might be tedious but I think it's worth it in the end, for the people using your mod.
 
 You might need to access a lot of things via reflection if they don't exist in the base version your mod is coded in. You can use Crossfabric's `ClassUtils` for getting things via reflection while supporting yarn and obfuscated names. See a small snippet of how it's used here:
