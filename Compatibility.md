@@ -1,5 +1,5 @@
 # Crossfabric
-<img src="https://github.com/user-attachments/assets/e29e18a7-cf85-4b2f-987c-9ff201752ad0" align="right">
+<img src="https://github.com/xNasuni/Crossfabric/raw/main/assets/overlay.png" align="right">
 
 Crossfabric is a library that mods can use to integrate multiversion easily!
 
@@ -7,7 +7,7 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 > Crossfabric is currently in **beta** and only supports **client-side Fabric mods** for now.  
 > Server-side support is planned for a future update.
 
-> **Crossfabric only officially supports Minecraft versions 1.16.5+**
+> **Crossfabric only officially supports Minecraft versions 1.19+**
 
 ### Maintaining Compatibility
 Since the JRE can run code from previous versions, your mod should target `Java 8`, and you shouldn't use any features from any version above that.
