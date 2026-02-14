@@ -1,5 +1,5 @@
 # Crossfabric
-<img src="/assets/overlay.png" align="right">
+<img src="https://github.com/xNasuni/Crossfabric/raw/main/assets/overlay.png" align="right">
 
 Crossfabric is a library that mods can use to integrate multiversion easily!
 
