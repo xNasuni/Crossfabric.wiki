@@ -1,5 +1,5 @@
 # Crossfabric
-<img src="https://github.com/user-attachments/assets/e29e18a7-cf85-4b2f-987c-9ff201752ad0" align="right">
+<img src="https://github.com/xNasuni/Crossfabric/raw/main/assets/overlay.png" align="right">
 
 Crossfabric is a library that mods can use to integrate multiversion easily!
 
@@ -7,7 +7,7 @@ Crossfabric is a library that mods can use to integrate multiversion easily!
 > Crossfabric is currently in **beta** and only supports **client-side Fabric mods** for now.  
 > Server-side support is planned for a future update.
 
-> **Crossfabric only officially supports Minecraft versions 1.16.5+**
+> **Crossfabric only officially supports Minecraft versions 1.19+**
 
 ### Using text with Crossfabric
 Crossfabric provides a replacement `VersionedText` object that has two methods that works on every version it supports, making it so you don't have to worry about any of the updates on Minecraft that added a lot of incompatibilities with old code.
