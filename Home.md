@@ -29,7 +29,7 @@ dependencies {
 >[!WARNING]
 > Before using crossfabric, make sure this is the right approach for your multiversion mod.
 >
-> Some devs use separate projects, modules, or branches for different versions (which can lead to duplicated code). Others use tools like [Stonecutter <img src="https://avatars.githubusercontent.com/u/184820522?s=48&v=4" width="24px" align="center">](https://github.com/stonecutter-versioning/stonecutter).  
+> Some devs use separate projects, modules, or branches for different versions (which can lead to duplicated code). Others use tools like [Stonecutter <img src="https://avatars.githubusercontent.com/u/184820522?s=48&v=4" width="24px" align="center">](https://codeberg.org/stonecutter/stonecutter).  
 > 
 > Crossfabric is different—it's goal is to keep everything in **one jar** with minimal extra space. The user downloads a single file that works across all versions since 1.19.
 
